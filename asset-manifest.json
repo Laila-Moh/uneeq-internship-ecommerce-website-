@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/uneeq-internship-ecommerce-website-/static/css/main.30f1b0d6.css",
+    "main.js": "/uneeq-internship-ecommerce-website-/static/js/main.0d7f6571.js",
+    "static/js/453.b0f7ff8f.chunk.js": "/uneeq-internship-ecommerce-website-/static/js/453.b0f7ff8f.chunk.js",
+    "index.html": "/uneeq-internship-ecommerce-website-/index.html",
+    "main.30f1b0d6.css.map": "/uneeq-internship-ecommerce-website-/static/css/main.30f1b0d6.css.map",
+    "main.0d7f6571.js.map": "/uneeq-internship-ecommerce-website-/static/js/main.0d7f6571.js.map",
+    "453.b0f7ff8f.chunk.js.map": "/uneeq-internship-ecommerce-website-/static/js/453.b0f7ff8f.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.30f1b0d6.css",
+    "static/js/main.0d7f6571.js"
+  ]
+}
